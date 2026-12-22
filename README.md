@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/tejassxo/Lazycode/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/tejassxo/Lazycode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/tejassxo/Lazycode/tree/master/0283-move-zeroes) |
+| [0435-non-overlapping-intervals](https://github.com/tejassxo/Lazycode/tree/master/0435-non-overlapping-intervals) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/tejassxo/Lazycode/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/tejassxo/Lazycode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/tejassxo/Lazycode/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
@@ -108,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/tejassxo/Lazycode/tree/master/0005-longest-palindromic-substring) |
 | [0053-maximum-subarray](https://github.com/tejassxo/Lazycode/tree/master/0053-maximum-subarray) |
+| [0435-non-overlapping-intervals](https://github.com/tejassxo/Lazycode/tree/master/0435-non-overlapping-intervals) |
 ## Binary Search
 |  |
 | ------- |
@@ -129,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/tejassxo/Lazycode/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/tejassxo/Lazycode/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/tejassxo/Lazycode/tree/master/0268-missing-number) |
+| [0435-non-overlapping-intervals](https://github.com/tejassxo/Lazycode/tree/master/0435-non-overlapping-intervals) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/tejassxo/Lazycode/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0451-sort-characters-by-frequency](https://github.com/tejassxo/Lazycode/tree/master/0451-sort-characters-by-frequency) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/tejassxo/Lazycode/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
@@ -155,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/tejassxo/Lazycode/tree/master/0011-container-with-most-water) |
+| [0435-non-overlapping-intervals](https://github.com/tejassxo/Lazycode/tree/master/0435-non-overlapping-intervals) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/tejassxo/Lazycode/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0767-reorganize-string](https://github.com/tejassxo/Lazycode/tree/master/0767-reorganize-string) |
 ## Boyer–Moore Majority Vote Algorithm
